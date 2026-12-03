@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="LUMEN — Intelligence as a Service">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="100%" stop-color="#111a30"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f6c453" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#f6c453" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffe9b0" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#90cdf4"/>
+      <stop offset="100%" stop-color="#4299e1"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e2a44" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- incoming beam -->
+  <path d="M60 210 L360 150" stroke="url(#beam)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"/>
+
+  <!-- prism -->
+  <g filter="url(#glow)">
+    <path d="M360 108 L420 192 L300 192 Z" fill="#0f172a" stroke="#f6c453" stroke-width="2.5" opacity="0.95"/>
+    <path d="M360 108 L338 192" stroke="#ffe9b0" stroke-width="1.2" opacity="0.7"/>
+  </g>
+
+  <!-- refracted rays into graph -->
+  <path d="M395 170 L760 92" stroke="#90cdf4" stroke-width="2" opacity="0.85"/>
+  <path d="M395 178 L770 150" stroke="#63b3ed" stroke-width="2" opacity="0.7"/>
+  <path d="M395 186 L765 214" stroke="#f6c453" stroke-width="2" opacity="0.75"/>
+
+  <!-- evidence graph -->
+  <g stroke="#4a5b7a" stroke-width="1.5">
+    <line x1="760" y1="92" x2="900" y2="60"/>
+    <line x1="760" y1="92" x2="770" y2="150"/>
+    <line x1="770" y1="150" x2="900" y2="60"/>
+    <line x1="770" y1="150" x2="765" y2="214"/>
+    <line x1="770" y1="150" x2="920" y2="180"/>
+    <line x1="765" y1="214" x2="920" y2="180"/>
+    <line x1="900" y1="60" x2="920" y2="180"/>
+    <line x1="920" y1="180" x2="1040" y2="120"/>
+    <line x1="900" y1="60" x2="1040" y2="120"/>
+    <line x1="765" y1="214" x2="880" y2="250"/>
+    <line x1="880" y1="250" x2="920" y2="180"/>
+  </g>
+  <g filter="url(#glow)">
+    <circle cx="760" cy="92" r="7" fill="url(#node)"/>
+    <circle cx="770" cy="150" r="8" fill="#f6c453"/>
+    <circle cx="765" cy="214" r="6" fill="url(#node)"/>
+    <circle cx="900" cy="60" r="6" fill="url(#node)"/>
+    <circle cx="920" cy="180" r="7" fill="url(#node)"/>
+    <circle cx="880" cy="250" r="5" fill="#90cdf4"/>
+    <circle cx="1040" cy="120" r="6" fill="#f6c453"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="72" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="14" fill="#f7fafc">LUMEN</text>
+  <text x="76" y="188" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6" fill="#a0aec0">INTELLIGENCE AS A SERVICE</text>
+  <text x="76" y="224" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-style="italic" fill="#f6c453">You ask the question. We investigate reality.</text>
+</svg>
